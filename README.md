@@ -3,11 +3,12 @@
 Haowei Ding
 
 - [Version 3 (November 28, 2026)](paper-v3.pdf) · Adds the fixed-rival comparison in Table 4 and two demand-grid checks.
-- [Version 2 (November 23, 2026)](paper-v2.pdf) · Matches the November 23 writing-sample text.
+- [Version 2 (November 23, 2026)](paper-v2.pdf) · 13-page layout of the same manuscript as v1.
+- [Version 1 (November 23, 2026)](paper-v1.pdf) · Original 10-page writing sample.
 
 How much must a firm know about its rivals to invest well? I compare investment rules in a continuous-time Cournot industry by computing the gain from a unilateral deviation on the same three-firm grid. The scripts construct their inputs from the model parameters. No external data are needed.
 
-## Results shared by v2 and v3
+## Results shared by all three versions
 
 From the repository root, use Python 3.13 and install NumPy and SciPy with `python -m pip install -r requirements.txt`. A virtual environment is useful for keeping these dependencies separate.
 
