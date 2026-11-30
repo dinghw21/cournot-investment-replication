@@ -1,0 +1,202 @@
+{
+  "baseline": {
+    "synchronized": {
+      "synchronized": {
+        "maximum_gain": 16.70379018617558,
+        "maximizing_state": [
+          0.1,
+          0.1,
+          0.1,
+          15.0
+        ],
+        "maximum_percent_gain": 12.717361896923943,
+        "maximum_gain_original_nodes": 16.70379018617558,
+        "maximum_percent_original_nodes": 12.717361896923943,
+        "common_interior_node_gain": 12.200805512796066,
+        "uniform_absolute_gain_error": 1.298793553526353e-07
+      },
+      "own_only": {
+        "maximum_gain": 0.2547170616101937,
+        "maximizing_state": [
+          0.1,
+          10.0,
+          10.0,
+          15.0
+        ],
+        "maximum_percent_gain": 0.251532964400502,
+        "maximum_gain_original_nodes": 0.2547170616101937,
+        "maximum_percent_original_nodes": 0.251532964400502,
+        "common_interior_node_gain": 0.04214916521078749,
+        "uniform_absolute_gain_error": 1.3278577176334548e-07,
+        "comparison_with_first_focal_rule": {
+          "first_focal_rule": "synchronized",
+          "minimum_payoff_improvement": 5.315685903797956,
+          "maximum_payoff_improvement": 16.638172988470785,
+          "common_interior_node_improvement": 12.158656347585278,
+          "minimum_fraction_of_available_gain_recovered": 0.975413182428283,
+          "common_interior_fraction_recovered": 0.9965453784861514
+        }
+      }
+    },
+    "aggregate": {
+      "synchronized": {
+        "maximum_gain": 13.897046603001655,
+        "maximizing_state": [
+          0.1,
+          0.1,
+          0.1,
+          15.0
+        ],
+        "maximum_percent_gain": 12.224781259832863,
+        "maximum_gain_original_nodes": 13.897046603001655,
+        "maximum_percent_original_nodes": 12.224781259832863,
+        "common_interior_node_gain": 10.174092647319753,
+        "uniform_absolute_gain_error": 6.4580637565318535e-09
+      },
+      "own_only": {
+        "maximum_gain": 0.2459435162043917,
+        "maximizing_state": [
+          0.1,
+          10.0,
+          10.0,
+          15.0
+        ],
+        "maximum_percent_gain": 0.2703875515973501,
+        "maximum_gain_original_nodes": 0.2459435162043917,
+        "maximum_percent_original_nodes": 0.2703875515973501,
+        "common_interior_node_gain": 0.001445016236630181,
+        "uniform_absolute_gain_error": 7.399674989961138e-09,
+        "comparison_with_first_focal_rule": {
+          "first_focal_rule": "synchronized",
+          "minimum_payoff_improvement": 4.464520414635203,
+          "maximum_payoff_improvement": 13.865187701880274,
+          "common_interior_node_improvement": 10.172647631083123,
+          "minimum_fraction_of_available_gain_recovered": 0.9730543312634542,
+          "common_interior_fraction_recovered": 0.9998579709968524
+        }
+      },
+      "aggregate": {
+        "maximum_gain": 0.013027391678917866,
+        "maximizing_state": [
+          0.1,
+          0.1,
+          10.0,
+          15.0
+        ],
+        "maximum_percent_gain": 0.013113651429308744,
+        "maximum_gain_original_nodes": 0.013027391678917866,
+        "maximum_percent_original_nodes": 0.013113651429308744,
+        "common_interior_node_gain": 3.703744681615717e-06,
+        "uniform_absolute_gain_error": 5.477608958236224e-09,
+        "comparison_with_first_focal_rule": {
+          "first_focal_rule": "synchronized",
+          "minimum_payoff_improvement": 4.465111547899305,
+          "maximum_payoff_improvement": 13.895471177094265,
+          "common_interior_node_improvement": 10.174088943575072,
+          "minimum_fraction_of_available_gain_recovered": 0.9987044091885622,
+          "common_interior_fraction_recovered": 0.9999996359631458
+        }
+      }
+    },
+    "own_only": {
+      "own_only": {
+        "maximum_gain": 0.24891129149733615,
+        "maximizing_state": [
+          0.1,
+          10.0,
+          10.0,
+          15.0
+        ],
+        "maximum_percent_gain": 0.27550041221063315,
+        "maximum_gain_original_nodes": 0.24891129149733615,
+        "maximum_percent_original_nodes": 0.27550041221063315,
+        "common_interior_node_gain": 0.0027348570804690553,
+        "uniform_absolute_gain_error": 5.857394873409446e-09
+      }
+    },
+    "static_example": {
+      "equal": 5.238485098079782,
+      "unequal": 6.497324644212444
+    },
+    "discounted_demand_cap_occupancy": {
+      "0.2": 0.19980973018212492,
+      "0.35": 0.36187375457307286
+    }
+  },
+  "wide": {
+    "aggregate": {
+      "aggregate": {
+        "maximum_gain": 0.013200793110684117,
+        "maximizing_state": [
+          0.1,
+          0.1,
+          10.0,
+          16.568421052631578
+        ],
+        "maximum_percent_gain": 0.012178555371716044,
+        "maximum_gain_original_nodes": 0.013184459110590296,
+        "maximum_percent_original_nodes": 0.012178555371716044,
+        "common_interior_node_gain": 2.8315822930835566e-06,
+        "uniform_absolute_gain_error": 1.782253346959152e-08
+      }
+    },
+    "synchronized": {
+      "synchronized": {
+        "maximum_gain": 28.43508964612937,
+        "maximizing_state": [
+          0.1,
+          0.1,
+          0.1,
+          29.9
+        ],
+        "maximum_percent_gain": 11.848517330995346,
+        "maximum_gain_original_nodes": 16.584754506053343,
+        "maximum_percent_original_nodes": 11.848517330995346,
+        "common_interior_node_gain": 12.050848435983113,
+        "uniform_absolute_gain_error": 1.918720224796297e-08
+      }
+    },
+    "discounted_demand_cap_occupancy": {
+      "0.2": 0.007643459223246383,
+      "0.35": 0.05794121568448463
+    }
+  },
+  "demand-mesh": {
+    "aggregate": {
+      "aggregate": {
+        "maximum_gain": 0.013034355544789378,
+        "maximizing_state": [
+          0.1,
+          10.0,
+          0.1,
+          15.0
+        ],
+        "maximum_percent_gain": 0.01322195105101232,
+        "maximum_gain_original_nodes": 0.013034355544789378,
+        "maximum_percent_original_nodes": 0.013209748574923921,
+        "common_interior_node_gain": 3.822839261147237e-06,
+        "uniform_absolute_gain_error": 4.487853726253519e-09
+      }
+    },
+    "synchronized": {
+      "synchronized": {
+        "maximum_gain": 16.69958693577692,
+        "maximizing_state": [
+          0.1,
+          0.1,
+          0.1,
+          15.0
+        ],
+        "maximum_percent_gain": 12.78539121450358,
+        "maximum_gain_original_nodes": 16.69958693577692,
+        "maximum_percent_original_nodes": 12.78539121450358,
+        "common_interior_node_gain": 12.194914485773097,
+        "uniform_absolute_gain_error": 1.2537723223388056e-07
+      }
+    },
+    "discounted_demand_cap_occupancy": {
+      "0.2": 0.19257685846806827,
+      "0.35": 0.35714670957158057
+    }
+  }
+}

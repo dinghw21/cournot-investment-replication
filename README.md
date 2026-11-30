@@ -1,12 +1,13 @@
 # A Continuous-Time Dynamic Cournot Game with Stochastic Demand and Capital Adjustment Costs
 
-Haowei Ding · November 23, 2026
+Haowei Ding
 
-[Read the paper (PDF)](paper.pdf)
+- [Version 3 (November 28, 2026)](paper-v3.pdf) · Adds the fixed-rival comparison in Table 4 and two demand-grid checks.
+- [Version 2 (November 23, 2026)](paper-v2.pdf) · Matches the November 23 writing-sample text.
 
-How much must a firm know about its rivals to invest well? I compare two investment rules in a continuous-time Cournot industry by computing the gain from a unilateral deviation on the same three-firm grid. This repository contains the paper, the Python code for the numerical experiments, and the reference results. The scripts construct their inputs from the model parameters. No external data are needed.
+How much must a firm know about its rivals to invest well? I compare investment rules in a continuous-time Cournot industry by computing the gain from a unilateral deviation on the same three-firm grid. The scripts construct their inputs from the model parameters. No external data are needed.
 
-## Reproduce the results
+## Results shared by v2 and v3
 
 From the repository root, use Python 3.13 and install NumPy and SciPy with `python -m pip install -r requirements.txt`. A virtual environment is useful for keeping these dependencies separate.
 
@@ -23,9 +24,19 @@ The saved [reference outputs](results/) correspond to those commands in order. T
 
 | Script | Results in the paper |
 | --- | --- |
-| [`compare_cournot_models.py`](Code/compare_cournot_models.py) | Investment and value in Table 1, the numerical data for Figure 1, and the wider demand-grid check |
+| [`compare_cournot_models.py`](Code/compare_cournot_models.py) | Investment and value in Table 1, data for Figure 1, full-state policy correction and residuals, and the demand-domain expansion |
 | [`refine_capital.py`](Code/refine_capital.py) | Capital-grid and capital-share sensitivity in Table 2 |
 | [`audit_synchronized.py`](Code/audit_synchronized.py) | Unilateral deviation gains in Table 3 on the 160,000-state and 1.28-million-state grids |
-| [`verify_projected_policy.py`](Code/verify_projected_policy.py) | Full-state policy correction and numerical residuals in Appendix C |
+| [`verify_projected_policy.py`](Code/verify_projected_policy.py) | Shared full-state routines and a standalone projected-policy check |
 
-On the baseline grid, the maximum unilateral deviation gain is approximately 16.704 under the synchronized own-stock rule and 0.01303 under the aggregate rule. Run times and small floating-point differences can vary by machine.
+## Additional v3 experiments
+
+With the rivals' synchronized policies fixed, the own-stock rule in Table 4 recovers at least 97.54% of the payoff gain available to a fully informed deviator at every baseline grid state. The other experiments widen the demand range or refine the demand grid.
+
+From the repository root, run the command below. The `--code-dir Code` option points the script to the shared routines in this repository layout.
+
+```sh
+python audit_checks.py --code-dir Code --experiment all > reproduced/audit_checks.json
+```
+
+The [v3 reference output](results/audit_checks.json) includes `baseline` for Table 4 and the recovery calculation, `wide` for the wider demand range, and `demand-mesh` for the finer grid. Pass any of these names to `--experiment` to run it on its own. Run times and small floating-point differences can vary by machine.
