@@ -1,0 +1,77 @@
+{
+  "sigma": 0.2,
+  "discount": 0.05,
+  "appendix_3d": {
+    "iterations": 227,
+    "value_change": 9.756519673942421e-06,
+    "static_residual": 3.8546943414985435e-13,
+    "rival_policy_change_from_target": 4.3999954624229787e-07
+  },
+  "full_games": [
+    {
+      "capital_nodes_each": 10,
+      "demand_nodes": 20,
+      "states": 20000,
+      "static_equation_residual": 3.8191672047105385e-13,
+      "policy_improvement_steps": 2,
+      "profile_evaluation_residual": 2.5053736862901133e-11,
+      "best_response_residual": 3.656197122836602e-09,
+      "gain_error_bound_given_computed_static_profits": 7.362501719399006e-08,
+      "gain_error_bound_including_static_roots": 7.654610471808168e-08,
+      "min_gain": 0.038336190788641034,
+      "max_gain": 0.09940776595911416,
+      "max_gain_state": [
+        4.5,
+        10.0,
+        0.1,
+        15.0
+      ],
+      "profile_value_at_max": 161.21161230575572,
+      "best_value_at_max": 161.31102007171484,
+      "max_gain_interior_nodes": 0.09203366350493525,
+      "max_gain_interior_state": [
+        4.5,
+        8.9,
+        1.2000000000000002,
+        14.21578947368421
+      ],
+      "max_gain_equal_capitals": 0.09569199045276378
+    },
+    {
+      "capital_nodes_each": 20,
+      "demand_nodes": 20,
+      "states": 160000,
+      "static_equation_residual": 3.9257486150745535e-13,
+      "policy_improvement_steps": 2,
+      "profile_evaluation_residual": 3.2984485477151326e-11,
+      "best_response_residual": 8.07800636820101e-11,
+      "gain_error_bound_given_computed_static_profits": 2.2752909831832285e-09,
+      "gain_error_bound_including_static_roots": 5.27789722887741e-09,
+      "min_gain": 1.0677622697130573e-06,
+      "max_gain": 0.01302718787431445,
+      "max_gain_state": [
+        0.1,
+        10.0,
+        0.1,
+        15.0
+      ],
+      "profile_value_at_max": 139.28751148052248,
+      "best_value_at_max": 139.3005386683968,
+      "max_gain_interior_nodes": 0.001966322782379848,
+      "max_gain_interior_state": [
+        0.6210526315789474,
+        9.478947368421053,
+        0.6210526315789474,
+        9.510526315789473
+      ],
+      "max_gain_equal_capitals": 0.001575689640787914,
+      "corrected_profile": {
+        "damped_improvement_iterations": 18,
+        "policy_evaluation_residual": 1.1857418313280382e-11,
+        "optimality_residual": 3.850534113780668e-09,
+        "uniform_gain_upper_bound_given_computed_static_profits": 7.724783064187897e-08,
+        "uniform_gain_upper_bound_including_static_roots": 8.025043688757315e-08
+      }
+    }
+  ]
+}

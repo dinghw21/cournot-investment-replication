@@ -1,0 +1,1006 @@
+{
+  "parameters": {
+    "r": 0.05,
+    "delta": 0.1,
+    "phi": 2.0,
+    "n": 3,
+    "kappa": 0.1,
+    "mean_demand": 10.0,
+    "gamma": 0.3,
+    "alpha": 1.0,
+    "A": 1.0,
+    "wage": 1.0
+  },
+  "axes_endpoints": {
+    "own_capital": [
+      0.1,
+      10
+    ],
+    "rival_sum": [
+      0.1,
+      20
+    ],
+    "demand": [
+      0.1,
+      15
+    ]
+  },
+  "rows": [
+    {
+      "capital": 1.0,
+      "demand": 5.0,
+      "synchronized": {
+        "value": 83.60812550309578,
+        "investment": 0.12526381535140146
+      },
+      "aggregate": {
+        "value": 78.70106041064582,
+        "investment": 0.4262705818626358
+      },
+      "aggregate_refined": {
+        "value": 78.60524179282852,
+        "investment": 0.4241212855187579
+      },
+      "synchronized_035": {
+        "value": 94.0488521103401,
+        "investment": 0.1240371568459048
+      },
+      "aggregate_035": {
+        "value": 89.00037407219614,
+        "investment": 0.42934560224681967
+      },
+      "aggregate_minus_synchronized": {
+        "value": -4.907065092449955,
+        "investment": 0.3010067665112343
+      },
+      "refined_minus_synchronized": {
+        "value": -5.002883710267255,
+        "investment": 0.2988574701673564
+      },
+      "volatility_change_aggregate": {
+        "value": 10.299313661550315,
+        "investment": 0.003075020384183891
+      },
+      "volatility_change_synchronized": {
+        "value": 10.44072660724433,
+        "investment": -0.0012266585054966639
+      },
+      "aggregate_value_derivatives": {
+        "own": 3.032738388931132,
+        "aggregate_rivals": -0.6186636709056376,
+        "diagonal": 1.7954110471198568,
+        "own_rivals_cross": -0.0999453299908187
+      },
+      "full_corrected": {
+        "value": 78.71017201880274,
+        "investment": 0.4254167745795461
+      }
+    },
+    {
+      "capital": 1.0,
+      "demand": 10.0,
+      "synchronized": {
+        "value": 116.95520617537274,
+        "investment": 0.21849159562545703
+      },
+      "aggregate": {
+        "value": 110.80949712315464,
+        "investment": 0.8090744001050685
+      },
+      "aggregate_refined": {
+        "value": 110.6569285689693,
+        "investment": 0.8059354014029438
+      },
+      "synchronized_035": {
+        "value": 127.59475454259248,
+        "investment": 0.21871681325674164
+      },
+      "aggregate_035": {
+        "value": 121.32334651092012,
+        "investment": 0.810002557690796
+      },
+      "aggregate_minus_synchronized": {
+        "value": -6.145709052218095,
+        "investment": 0.5905828044796114
+      },
+      "refined_minus_synchronized": {
+        "value": -6.298277606403431,
+        "investment": 0.5874438057774868
+      },
+      "volatility_change_aggregate": {
+        "value": 10.513849387765475,
+        "investment": 0.0009281575857275071
+      },
+      "volatility_change_synchronized": {
+        "value": 10.639548367219746,
+        "investment": 0.0002252176312846077
+      },
+      "aggregate_value_derivatives": {
+        "own": 4.844374893894812,
+        "aggregate_rivals": -1.07200011795153,
+        "diagonal": 2.700374657991752,
+        "own_rivals_cross": -0.14035850308572934
+      },
+      "full_corrected": {
+        "value": 110.82054149526954,
+        "investment": 0.8079461498920943
+      }
+    },
+    {
+      "capital": 1.0,
+      "demand": 14.0,
+      "synchronized": {
+        "value": 149.88676459252622,
+        "investment": 0.33844231874397723
+      },
+      "aggregate": {
+        "value": 142.65026078834367,
+        "investment": 1.1149697672483088
+      },
+      "aggregate_refined": {
+        "value": 142.4482821301446,
+        "investment": 1.1112823097910498
+      },
+      "synchronized_035": {
+        "value": 158.2853561260008,
+        "investment": 0.33751753395698236
+      },
+      "aggregate_035": {
+        "value": 150.97292084625028,
+        "investment": 1.1152944246556258
+      },
+      "aggregate_minus_synchronized": {
+        "value": -7.236503804182547,
+        "investment": 0.7765274485043315
+      },
+      "refined_minus_synchronized": {
+        "value": -7.438482462381614,
+        "investment": 0.7728399910470726
+      },
+      "volatility_change_aggregate": {
+        "value": 8.322660057906603,
+        "investment": 0.0003246574073170194
+      },
+      "volatility_change_synchronized": {
+        "value": 8.398591533474587,
+        "investment": -0.00092478478699487
+      },
+      "aggregate_value_derivatives": {
+        "own": 6.2823314914810044,
+        "aggregate_rivals": -1.4180316939682365,
+        "diagonal": 3.4462681035445315,
+        "own_rivals_cross": -0.15963776006033156
+      },
+      "full_corrected": {
+        "value": 142.66447611292347,
+        "investment": 1.113725982902365
+      }
+    },
+    {
+      "capital": 5.0,
+      "demand": 5.0,
+      "synchronized": {
+        "value": 86.82132398715221,
+        "investment": 0.0
+      },
+      "aggregate": {
+        "value": 82.80446941932857,
+        "investment": 0.08257776392983683
+      },
+      "aggregate_refined": {
+        "value": 82.74751924001929,
+        "investment": 0.08235978418023646
+      },
+      "synchronized_035": {
+        "value": 97.29902105210556,
+        "investment": 0.0
+      },
+      "aggregate_035": {
+        "value": 93.17792584784645,
+        "investment": 0.08845500140428757
+      },
+      "aggregate_minus_synchronized": {
+        "value": -4.016854567823643,
+        "investment": 0.08257776392983683
+      },
+      "refined_minus_synchronized": {
+        "value": -4.073804747132925,
+        "investment": 0.08235978418023646
+      },
+      "volatility_change_aggregate": {
+        "value": 10.373456428517883,
+        "investment": 0.005877237474450736
+      },
+      "volatility_change_synchronized": {
+        "value": 10.477697064953347,
+        "investment": 0.0
+      },
+      "aggregate_value_derivatives": {
+        "own": 1.285252487022118,
+        "aggregate_rivals": -0.2991224299120241,
+        "diagonal": 0.6870076271980698,
+        "own_rivals_cross": -0.006662156285329729
+      },
+      "full_corrected": {
+        "value": 82.80730531094008,
+        "investment": 0.08242828760895758
+      }
+    },
+    {
+      "capital": 5.0,
+      "demand": 10.0,
+      "synchronized": {
+        "value": 121.45032044593167,
+        "investment": 3.211038332696791e-11
+      },
+      "aggregate": {
+        "value": 116.68890987290378,
+        "investment": 0.23502540617006323
+      },
+      "aggregate_refined": {
+        "value": 116.62960500142397,
+        "investment": 0.23484025299873756
+      },
+      "synchronized_035": {
+        "value": 132.11400437179884,
+        "investment": 3.211038332696791e-11
+      },
+      "aggregate_035": {
+        "value": 127.28021864057098,
+        "investment": 0.23969179845438
+      },
+      "aggregate_minus_synchronized": {
+        "value": -4.761410573027888,
+        "investment": 0.23502540613795286
+      },
+      "refined_minus_synchronized": {
+        "value": -4.820715444507698,
+        "investment": 0.2348402529666272
+      },
+      "volatility_change_aggregate": {
+        "value": 10.5913087676672,
+        "investment": 0.004666392284316756
+      },
+      "volatility_change_synchronized": {
+        "value": 10.663683925867176,
+        "investment": 0.0
+      },
+      "aggregate_value_derivatives": {
+        "own": 1.865696233975009,
+        "aggregate_rivals": -0.47378123418838247,
+        "diagonal": 0.918133765598244,
+        "own_rivals_cross": -0.008012959542364903
+      },
+      "full_corrected": {
+        "value": 116.6928626876333,
+        "investment": 0.23482537602272777
+      }
+    },
+    {
+      "capital": 5.0,
+      "demand": 14.0,
+      "synchronized": {
+        "value": 155.4245904998464,
+        "investment": 1.666162945287253e-09
+      },
+      "aggregate": {
+        "value": 150.03923932966114,
+        "investment": 0.36153172749709567
+      },
+      "aggregate_refined": {
+        "value": 149.97896642020578,
+        "investment": 0.3614100871044517
+      },
+      "synchronized_035": {
+        "value": 163.83778216355233,
+        "investment": 1.745939692228922e-09
+      },
+      "aggregate_035": {
+        "value": 158.40734538883981,
+        "investment": 0.3639118399929591
+      },
+      "aggregate_minus_synchronized": {
+        "value": -5.38535117018526,
+        "investment": 0.36153172583093274
+      },
+      "refined_minus_synchronized": {
+        "value": -5.4456240796406234,
+        "investment": 0.3614100854382888
+      },
+      "volatility_change_aggregate": {
+        "value": 8.368106059178672,
+        "investment": 0.002380112495863451
+      },
+      "volatility_change_synchronized": {
+        "value": 8.41319166370593,
+        "investment": 7.977674694166895e-11
+      },
+      "aggregate_value_derivatives": {
+        "own": 2.3499180069298102,
+        "aggregate_rivals": -0.6322023968089693,
+        "diagonal": 1.0855132133118717,
+        "own_rivals_cross": -0.008209012654197143
+      },
+      "full_corrected": {
+        "value": 150.04437867688222,
+        "investment": 0.3612424018832352
+      }
+    },
+    {
+      "capital": 9.0,
+      "demand": 5.0,
+      "synchronized": {
+        "value": 88.38334992906512,
+        "investment": 0.0
+      },
+      "aggregate": {
+        "value": 84.99448177437803,
+        "investment": 2.63966502928265e-11
+      },
+      "aggregate_refined": {
+        "value": 84.92878263813817,
+        "investment": 2.6252128460365667e-11
+      },
+      "synchronized_035": {
+        "value": 98.88366443529556,
+        "investment": 0.0
+      },
+      "aggregate_035": {
+        "value": 95.39149757071651,
+        "investment": 6.905735980144779e-11
+      },
+      "aggregate_minus_synchronized": {
+        "value": -3.3888681546870885,
+        "investment": 2.63966502928265e-11
+      },
+      "refined_minus_synchronized": {
+        "value": -3.4545672909269456,
+        "investment": 2.6252128460365667e-11
+      },
+      "volatility_change_aggregate": {
+        "value": 10.39701579633848,
+        "investment": 4.266070950862129e-11
+      },
+      "volatility_change_synchronized": {
+        "value": 10.500314506230438,
+        "investment": 0.0
+      },
+      "aggregate_value_derivatives": {
+        "own": 0.8725515180683822,
+        "aggregate_rivals": -0.22431533688821856,
+        "diagonal": 0.42392084429194504,
+        "own_rivals_cross": -0.0027151887842461844
+      },
+      "full_corrected": {
+        "value": 84.99426800708682,
+        "investment": 2.0139047091956477e-16
+      }
+    },
+    {
+      "capital": 9.0,
+      "demand": 10.0,
+      "synchronized": {
+        "value": 123.5555609196233,
+        "investment": 0.0
+      },
+      "aggregate": {
+        "value": 119.6012559419638,
+        "investment": 0.06957177332046426
+      },
+      "aggregate_refined": {
+        "value": 119.5260168339057,
+        "investment": 0.069435750593581
+      },
+      "synchronized_035": {
+        "value": 134.2399681336289,
+        "investment": 0.0
+      },
+      "aggregate_035": {
+        "value": 130.19459695196218,
+        "investment": 0.07326612832686702
+      },
+      "aggregate_minus_synchronized": {
+        "value": -3.954304977659504,
+        "investment": 0.06957177332046426
+      },
+      "refined_minus_synchronized": {
+        "value": -4.029544085717603,
+        "investment": 0.069435750593581
+      },
+      "volatility_change_aggregate": {
+        "value": 10.593341009998383,
+        "investment": 0.0036943550064027636
+      },
+      "volatility_change_synchronized": {
+        "value": 10.684407214005603,
+        "investment": 0.0
+      },
+      "aggregate_value_derivatives": {
+        "own": 1.2311662229370142,
+        "aggregate_rivals": -0.3318771991645134,
+        "diagonal": 0.5674118246079873,
+        "own_rivals_cross": -0.0031021375449490464
+      },
+      "full_corrected": {
+        "value": 119.60108995586891,
+        "investment": 0.0694783065500764
+      }
+    },
+    {
+      "capital": 9.0,
+      "demand": 14.0,
+      "synchronized": {
+        "value": 157.99616949713578,
+        "investment": 0.0
+      },
+      "aggregate": {
+        "value": 153.54605608000486,
+        "investment": 0.14940898868121644
+      },
+      "aggregate_refined": {
+        "value": 153.46448841716006,
+        "investment": 0.14929260545240083
+      },
+      "synchronized_035": {
+        "value": 166.42022190034118,
+        "investment": 0.0
+      },
+      "aggregate_035": {
+        "value": 161.9024377716253,
+        "investment": 0.15137908386595106
+      },
+      "aggregate_minus_synchronized": {
+        "value": -4.450113417130922,
+        "investment": 0.14940898868121644
+      },
+      "refined_minus_synchronized": {
+        "value": -4.531681079975726,
+        "investment": 0.14929260545240083
+      },
+      "volatility_change_aggregate": {
+        "value": 8.356381691620442,
+        "investment": 0.0019700951847346215
+      },
+      "volatility_change_synchronized": {
+        "value": 8.424052403205394,
+        "investment": 0.0
+      },
+      "aggregate_value_derivatives": {
+        "own": 1.5365841681794605,
+        "aggregate_rivals": -0.42750298151023736,
+        "diagonal": 0.6815782051589858,
+        "own_rivals_cross": -0.0034525763660066024
+      },
+      "full_corrected": {
+        "value": 153.5461300425416,
+        "investment": 0.1493351770624339
+      }
+    }
+  ],
+  "sign_counts_interior_diagonal_grid": {
+    "gap": {
+      "value": {
+        "min": -7.563930910828162,
+        "max": -2.990395816466034,
+        "positive": 0,
+        "negative": 324,
+        "within_1e-8_of_zero": 0
+      },
+      "investment": {
+        "min": 0.0,
+        "max": 0.8945824881818889,
+        "positive": 275,
+        "negative": 0,
+        "within_1e-8_of_zero": 49
+      }
+    },
+    "refined_gap": {
+      "value": {
+        "min": -7.815705611079352,
+        "max": -3.0482619330993543,
+        "positive": 0,
+        "negative": 324,
+        "within_1e-8_of_zero": 0
+      },
+      "investment": {
+        "min": 0.0,
+        "max": 0.8885033789329557,
+        "positive": 275,
+        "negative": 0,
+        "within_1e-8_of_zero": 49
+      }
+    },
+    "volatility_aggregate": {
+      "value": {
+        "min": 8.165933390354468,
+        "max": 10.931169880586495,
+        "positive": 324,
+        "negative": 0,
+        "within_1e-8_of_zero": 0
+      },
+      "investment": {
+        "min": -0.0002526510838354312,
+        "max": 0.009017104396599085,
+        "positive": 267,
+        "negative": 4,
+        "within_1e-8_of_zero": 53
+      }
+    },
+    "volatility_synchronized": {
+      "value": {
+        "min": 8.237694012853495,
+        "max": 11.03159467421554,
+        "positive": 324,
+        "negative": 0,
+        "within_1e-8_of_zero": 0
+      },
+      "investment": {
+        "min": -0.004499641394497517,
+        "max": 0.00688548665019173,
+        "positive": 47,
+        "negative": 24,
+        "within_1e-8_of_zero": 253
+      }
+    }
+  },
+  "figure": {
+    "investment_k_synchronized_aggregate": [
+      [
+        0.7,
+        0.3076704935019565,
+        0.9496706491410942
+      ],
+      [
+        0.99,
+        0.22146422555467365,
+        0.8136622762592356
+      ],
+      [
+        1.28,
+        0.17312527664598895,
+        0.7063543685401101
+      ],
+      [
+        1.57,
+        0.16655600408140692,
+        0.6253740628805704
+      ],
+      [
+        1.86,
+        0.13367802729652184,
+        0.5609095065208782
+      ],
+      [
+        2.1500000000000004,
+        0.08834913969079808,
+        0.5039295754848381
+      ],
+      [
+        2.4400000000000004,
+        0.061447360297890156,
+        0.45793886391724
+      ],
+      [
+        2.7300000000000004,
+        0.03753852034353958,
+        0.41406601066392246
+      ],
+      [
+        3.0200000000000005,
+        0.01929601839751309,
+        0.37527846448140934
+      ],
+      [
+        3.3100000000000005,
+        0.0053030282288665295,
+        0.34707093526599103
+      ],
+      [
+        3.6000000000000005,
+        0.0017868218132572609,
+        0.34445186857598475
+      ],
+      [
+        3.8900000000000006,
+        1.467626032880236e-09,
+        0.3285310995120984
+      ],
+      [
+        4.180000000000001,
+        6.77691672854842e-10,
+        0.29918107030276897
+      ],
+      [
+        4.470000000000001,
+        2.886851528050213e-10,
+        0.27408717669201405
+      ],
+      [
+        4.760000000000001,
+        7.554254167398851e-11,
+        0.2508965359124734
+      ],
+      [
+        5.050000000000001,
+        2.69400673675408e-11,
+        0.23182002267660504
+      ],
+      [
+        5.340000000000001,
+        0.0,
+        0.21356659202553854
+      ],
+      [
+        5.630000000000001,
+        0.0,
+        0.19767611472804636
+      ],
+      [
+        5.920000000000001,
+        0.0,
+        0.18243682515235485
+      ],
+      [
+        6.210000000000001,
+        0.0,
+        0.16853987986117536
+      ],
+      [
+        6.500000000000001,
+        0.0,
+        0.15544938799651417
+      ],
+      [
+        6.790000000000001,
+        0.0,
+        0.14312449041896158
+      ],
+      [
+        7.080000000000001,
+        0.0,
+        0.13170235920990594
+      ],
+      [
+        7.370000000000001,
+        0.0,
+        0.12066639081656708
+      ],
+      [
+        7.660000000000001,
+        0.0,
+        0.1105904743099631
+      ],
+      [
+        7.950000000000001,
+        0.0,
+        0.1007369842055852
+      ],
+      [
+        8.24,
+        0.0,
+        0.09166978757194591
+      ],
+      [
+        8.530000000000001,
+        0.0,
+        0.08287089912184077
+      ],
+      [
+        8.82,
+        0.0,
+        0.07459919181654706
+      ],
+      [
+        9.11,
+        0.0,
+        0.06669013926419384
+      ],
+      [
+        9.4,
+        0.0,
+        0.059108621554907634
+      ]
+    ],
+    "profit_rival_stock_and_own_profit": [
+      [
+        0.1,
+        6.497324644212757
+      ],
+      [
+        0.1375,
+        6.27942771157517
+      ],
+      [
+        0.175,
+        6.1119570392761196
+      ],
+      [
+        0.2125,
+        5.978203769777577
+      ],
+      [
+        0.25,
+        5.868470848259241
+      ],
+      [
+        0.2875,
+        5.776662315702346
+      ],
+      [
+        0.32499999999999996,
+        5.69871512071889
+      ],
+      [
+        0.36250000000000004,
+        5.631797411956896
+      ],
+      [
+        0.4,
+        5.573864809863783
+      ],
+      [
+        0.4375,
+        5.523399130391359
+      ],
+      [
+        0.475,
+        5.479246702080108
+      ],
+      [
+        0.5125,
+        5.440514149179062
+      ],
+      [
+        0.5499999999999999,
+        5.406498891879657
+      ],
+      [
+        0.5875,
+        5.376641449513646
+      ],
+      [
+        0.625,
+        5.350491899883469
+      ],
+      [
+        0.6625,
+        5.32768580080139
+      ],
+      [
+        0.7,
+        5.307926601712574
+      ],
+      [
+        0.7374999999999999,
+        5.290972612273039
+      ],
+      [
+        0.7749999999999999,
+        5.276627241118883
+      ],
+      [
+        0.8125,
+        5.264731631300318
+      ],
+      [
+        0.85,
+        5.255159089871903
+      ],
+      [
+        0.8875,
+        5.2478108912363854
+      ],
+      [
+        0.9249999999999999,
+        5.242613159270721
+      ],
+      [
+        0.9624999999999999,
+        5.239514622066421
+      ],
+      [
+        1.0,
+        5.238485098079901
+      ]
+    ]
+  },
+  "high_volatility_finite_box_only_k5_p10": {
+    "value": 155.86245590861137,
+    "investment": 0.2684326783427172
+  },
+  "demand_upper_29_9_k5_p10": {
+    "0.2": {
+      "synchronized": {
+        "value": 130.45871026011207,
+        "investment": 8.027595831737274e-12
+      },
+      "aggregate": {
+        "value": 125.55974192699034,
+        "investment": 0.23629374187053362
+      },
+      "synchronized_diagnostics": {
+        "sigma": 0.2,
+        "shape": [
+          20,
+          39
+        ],
+        "iterations": 30,
+        "static_residual": 7.709388682997087e-13,
+        "policy_residual": 3.1725733151688473e-11,
+        "best_response_residual": 1.3130616594025923e-09,
+        "max_policy_update": 7.599229145505149e-06
+      },
+      "aggregate_diagnostics": {
+        "sigma": 0.2,
+        "shape": [
+          20,
+          20,
+          39
+        ],
+        "iterations": 36,
+        "static_residual": 7.993605777301127e-13,
+        "policy_residual": 5.502442945726216e-11,
+        "best_response_residual": 7.895550879766233e-11,
+        "max_policy_update": 6.161191631104401e-06
+      }
+    },
+    "0.35": {
+      "synchronized": {
+        "value": 167.79148008535233,
+        "investment": 1.6015038425210205e-11
+      },
+      "aggregate": {
+        "value": 162.49490825323127,
+        "investment": 0.24504022310885953
+      },
+      "synchronized_diagnostics": {
+        "sigma": 0.35,
+        "shape": [
+          20,
+          39
+        ],
+        "iterations": 30,
+        "static_residual": 7.709388682997087e-13,
+        "policy_residual": 1.0147260809389991e-10,
+        "best_response_residual": 1.3476224580699636e-09,
+        "max_policy_update": 7.630758545484895e-06
+      },
+      "aggregate_diagnostics": {
+        "sigma": 0.35,
+        "shape": [
+          20,
+          20,
+          39
+        ],
+        "iterations": 36,
+        "static_residual": 7.993605777301127e-13,
+        "policy_residual": 1.7136869701062096e-10,
+        "best_response_residual": 1.8712142946242238e-10,
+        "max_policy_update": 6.145729151807444e-06
+      }
+    }
+  },
+  "solver_diagnostics": {
+    "synchronized": {
+      "sigma": 0.2,
+      "shape": [
+        20,
+        20
+      ],
+      "iterations": 28,
+      "static_residual": 3.730349362740526e-13,
+      "policy_residual": 4.710898338089464e-12,
+      "best_response_residual": 2.4621149563586187e-09,
+      "max_policy_update": 5.32998354185743e-06
+    },
+    "aggregate": {
+      "sigma": 0.2,
+      "shape": [
+        20,
+        20,
+        20
+      ],
+      "iterations": 32,
+      "static_residual": 3.8546943414985435e-13,
+      "policy_residual": 7.297273896256229e-12,
+      "best_response_residual": 3.6287772786636197e-10,
+      "max_policy_update": 9.257553801322871e-06
+    },
+    "aggregate_refined": {
+      "sigma": 0.2,
+      "shape": [
+        20,
+        40,
+        20
+      ],
+      "iterations": 32,
+      "static_residual": 3.907985046680551e-13,
+      "policy_residual": 2.95668393739644e-11,
+      "best_response_residual": 3.602629305987648e-10,
+      "max_policy_update": 7.133401368264458e-06
+    },
+    "synchronized_035": {
+      "sigma": 0.35,
+      "shape": [
+        20,
+        20
+      ],
+      "iterations": 28,
+      "static_residual": 3.730349362740526e-13,
+      "policy_residual": 1.254996107036277e-11,
+      "best_response_residual": 2.428577339230742e-09,
+      "max_policy_update": 5.3540218012404495e-06
+    },
+    "aggregate_035": {
+      "sigma": 0.35,
+      "shape": [
+        20,
+        20,
+        20
+      ],
+      "iterations": 32,
+      "static_residual": 3.8546943414985435e-13,
+      "policy_residual": 1.837996421727439e-11,
+      "best_response_residual": 3.6838265771166334e-10,
+      "max_policy_update": 9.221151330285338e-06
+    },
+    "aggregate_2_bounded": {
+      "sigma": 2.0,
+      "shape": [
+        20,
+        20,
+        20
+      ],
+      "iterations": 32,
+      "static_residual": 3.8546943414985435e-13,
+      "policy_residual": 7.055724893234583e-10,
+      "best_response_residual": 8.264624540288423e-10,
+      "max_policy_update": 9.143124332755548e-06
+    }
+  },
+  "full_game_test_of_new_aggregate_rule": {
+    "capital_nodes_each": 20,
+    "demand_nodes": 20,
+    "states": 160000,
+    "static_equation_residual": 3.9257486150745535e-13,
+    "policy_improvement_steps": 2,
+    "profile_evaluation_residual": 5.927904049790947e-11,
+    "best_response_residual": 8.50148983871403e-11,
+    "gain_error_bound_given_computed_static_profits": 2.8858787777009953e-09,
+    "gain_error_bound_including_static_roots": 5.888485023395177e-09,
+    "min_gain": 1.0640163310426942e-06,
+    "max_gain": 0.013027391671641908,
+    "max_gain_state": [
+      0.1,
+      10.0,
+      0.1,
+      15.0
+    ],
+    "profile_value_at_max": 139.28754009761604,
+    "best_value_at_max": 139.3005674892877,
+    "max_gain_interior_nodes": 0.0019664169205242388,
+    "max_gain_interior_state": [
+      0.6210526315789474,
+      9.478947368421053,
+      0.6210526315789474,
+      9.510526315789473
+    ],
+    "max_gain_equal_capitals": 0.0015754259052869202,
+    "corrected_profile": {
+      "damped_improvement_iterations": 18,
+      "policy_evaluation_residual": 7.825053154270414e-11,
+      "optimality_residual": 3.850079366429782e-09,
+      "uniform_gain_upper_bound_given_computed_static_profits": 7.856659795944972e-08,
+      "uniform_gain_upper_bound_including_static_roots": 8.15692042051439e-08
+    }
+  },
+  "seconds_this_run": {
+    "synchronized": 0.05,
+    "aggregate": 0.39,
+    "aggregate_refined": 0.82,
+    "synchronized_035": 0.07,
+    "aggregate_035": 0.43,
+    "aggregate_2_bounded": 0.59,
+    "full_grid_audit_and_correction": 17.57
+  }
+}

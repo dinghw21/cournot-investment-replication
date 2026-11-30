@@ -1,0 +1,189 @@
+{
+  "discount": 0.05,
+  "volatility": 0.2,
+  "shape": [
+    40,
+    40,
+    40,
+    20
+  ],
+  "static_equation_residual": 3.943512183468556e-13,
+  "synchronized_own_stock_extension": {
+    "all_states_max": {
+      "state": [
+        0.1,
+        0.1,
+        0.1,
+        15.0
+      ],
+      "profile_value": 155.49230988147423,
+      "best_response_value": 171.58771286518336,
+      "gain": 16.095402983709135,
+      "prescribed_investment": 1.1260582990432972,
+      "best_response_investment": 2.5266714259228715,
+      "percent_gain_over_profile": 10.351253380940857,
+      "annualized_gain": 0.8047701491854569,
+      "annualized_profile_value": 7.7746154940737116
+    },
+    "interior_states_max": {
+      "state": [
+        0.3538461538461538,
+        0.3538461538461538,
+        0.3538461538461538,
+        14.21578947368421
+      ],
+      "profile_value": 150.00444274848394,
+      "best_response_value": 165.0709633212937,
+      "gain": 15.066520572809765,
+      "prescribed_investment": 0.6590497478199341,
+      "best_response_investment": 1.7203525388170926,
+      "percent_gain_over_profile": 10.044049560633455,
+      "annualized_gain": 0.7533260286404883,
+      "annualized_profile_value": 7.500222137424197
+    },
+    "equal_initial_stocks_max": {
+      "state": [
+        0.1,
+        0.1,
+        0.1,
+        15.0
+      ],
+      "profile_value": 155.49230988147423,
+      "best_response_value": 171.58771286518336,
+      "gain": 16.095402983709135,
+      "prescribed_investment": 1.1260582990432972,
+      "best_response_investment": 2.5266714259228715,
+      "percent_gain_over_profile": 10.351253380940857,
+      "annualized_gain": 0.8047701491854569,
+      "annualized_profile_value": 7.7746154940737116
+    },
+    "max_pointwise_percent_gain": {
+      "state": [
+        0.1,
+        0.1,
+        0.1,
+        0.1
+      ],
+      "profile_value": 61.71800944927726,
+      "best_response_value": 69.47099860632407,
+      "gain": 7.752989157046812,
+      "prescribed_investment": 0.0,
+      "best_response_investment": 0.21149237180444058,
+      "percent_gain_over_profile": 12.56195594483419,
+      "annualized_gain": 0.3876494578523406,
+      "annualized_profile_value": 3.0859004724638632
+    },
+    "common_interior_equal_stock_node": {
+      "state": [
+        1.1153846153846154,
+        1.1153846153846154,
+        1.1153846153846154,
+        10.294736842105262
+      ],
+      "profile_value": 119.6181328558559,
+      "best_response_value": 131.37652734498894,
+      "gain": 11.758394489133039,
+      "prescribed_investment": 0.2086701772832712,
+      "best_response_investment": 0.8005088192090499,
+      "percent_gain_over_profile": 9.829943177011733,
+      "annualized_gain": 0.587919724456652,
+      "annualized_profile_value": 5.980906642792796
+    },
+    "minimum_gain": 5.212164451174402,
+    "minimum_profile_value": 56.33983985866782,
+    "uniform_percent_gain_upper_bound_including_static_roots": 12.561955958590062,
+    "policy_evaluation_residual": 7.434391378338331e-11,
+    "best_response_residual": 1.8052759287456865e-10,
+    "gain_error_bound_including_static_roots": 8.113622832453647e-09,
+    "best_response_improvement_steps": 4
+  },
+  "aggregate_extension": {
+    "all_states_max": {
+      "state": [
+        0.1,
+        0.1,
+        10.0,
+        14.21578947368421
+      ],
+      "profile_value": 133.84601748370454,
+      "best_response_value": 133.8556889186001,
+      "gain": 0.009671434895551556,
+      "prescribed_investment": 1.8336364049726621,
+      "best_response_investment": 2.0083119919711176,
+      "percent_gain_over_profile": 0.007225792053715032,
+      "annualized_gain": 0.00048357174477757785,
+      "annualized_profile_value": 6.692300874185228
+    },
+    "interior_states_max": {
+      "state": [
+        0.3538461538461538,
+        0.3538461538461538,
+        9.746153846153845,
+        9.510526315789473
+      ],
+      "profile_value": 100.91470698319219,
+      "best_response_value": 100.91815257797236,
+      "gain": 0.003445594780174588,
+      "prescribed_investment": 0.9640824470896354,
+      "best_response_investment": 1.0257831809715736,
+      "percent_gain_over_profile": 0.0034143633600883048,
+      "annualized_gain": 0.0001722797390087294,
+      "annualized_profile_value": 5.04573534915961
+    },
+    "equal_initial_stocks_max": {
+      "state": [
+        0.1,
+        0.1,
+        0.1,
+        15.0
+      ],
+      "profile_value": 146.81806725940078,
+      "best_response_value": 146.82148630047985,
+      "gain": 0.0034190410790699843,
+      "prescribed_investment": 2.599032623140143,
+      "best_response_investment": 2.462498576818008,
+      "percent_gain_over_profile": 0.0023287604467842242,
+      "annualized_gain": 0.00017095205395349923,
+      "annualized_profile_value": 7.340903362970039
+    },
+    "max_pointwise_percent_gain": {
+      "state": [
+        0.1,
+        0.1,
+        10.0,
+        6.373684210526315
+      ],
+      "profile_value": 80.72341995908272,
+      "best_response_value": 80.73164954017595,
+      "gain": 0.008229581093232241,
+      "prescribed_investment": 0.7764345682840703,
+      "best_response_investment": 0.8766340340184655,
+      "percent_gain_over_profile": 0.01019478745747352,
+      "annualized_gain": 0.00041147905466161206,
+      "annualized_profile_value": 4.0361709979541365
+    },
+    "common_interior_equal_stock_node": {
+      "state": [
+        1.1153846153846154,
+        1.1153846153846154,
+        1.1153846153846154,
+        10.294736842105262
+      ],
+      "profile_value": 113.36808012320172,
+      "best_response_value": 113.3680901493049,
+      "gain": 1.0026103183236046e-05,
+      "prescribed_investment": 0.7814642938878495,
+      "best_response_investment": 0.7798931136549998,
+      "percent_gain_over_profile": 8.843850202226473e-06,
+      "annualized_gain": 5.013051591618023e-07,
+      "annualized_profile_value": 5.668404006160086
+    },
+    "minimum_gain": 3.3333528079992902e-06,
+    "minimum_profile_value": 54.777641005064446,
+    "uniform_percent_gain_upper_bound_including_static_roots": 0.01019479940253926,
+    "policy_evaluation_residual": 1.1026557444893115e-10,
+    "best_response_residual": 2.2102914095344095e-10,
+    "gain_error_bound_including_static_roots": 9.64208700734205e-09,
+    "best_response_improvement_steps": 2
+  }
+}
