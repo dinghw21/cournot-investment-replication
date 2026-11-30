@@ -1,0 +1,1 @@
+# cournot-investment-replication
